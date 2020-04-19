@@ -1,4 +1,4 @@
-module.export={
-    user:'bluehawana',
-    password:'REDACTED_ROTATE_ME'
+module.exports = {
+    user: 'bluehawana',
+    password: 'REDACTED_ROTATE_ME'
 }
