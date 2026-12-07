@@ -1,5 +1,25 @@
-This is a lab from backend course of ITHS which works from backend with node.js. 
-Built Film Database which inludes 3 tables, Actors, Movie-Actors and Movies.
-And use Main.js to join these 3 tables togeter. 
-Use localhost://3000/movies to see all movies after joion which include information of Movie.title, Movie.Director,Movie.Actor
-Use localhostÖ//3000/movies/?awards=oscar or Golden Globe Awards to set query which only shows movies which has awards.
+# Film database API: Node.js and MySQL lab
+
+A small Express API over a MySQL film database, built as a lab in a back-end programming course at IT-Högskolan (ITHS, 2020). The database has three tables (`Movies`, `Actors` and the join table `Actors_Movies`), and the API joins them to return each movie's title, director, actors and awards.
+
+## Endpoints (`main.js`)
+
+- `GET /movies`: all movies with title, director, actor name and awards
+- `GET /movies?awards=<award>`: only movies with the given award, for example `?awards=Oscar`
+
+## Tech stack
+
+Node.js, Express, mysql (connection pool), Bootstrap and jQuery for the static page.
+
+## Running
+
+1. Create a MySQL database named `Films` with the three tables above.
+2. Create `pw.js` in the project root that exports `user` and `password` for the database.
+3. Install and start:
+
+```bash
+npm install
+node main.js   # API on http://localhost:3000
+```
+
+`npm start` runs `app.js` instead, which serves the static page in `views/` on port 3000.
